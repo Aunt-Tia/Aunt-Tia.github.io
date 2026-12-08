@@ -1,157 +1,157 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "deals": [
     {
-      "origin": "YVR",
-      "destination": "YLW",
-      "originCity": "Vancouver",
-      "destinationCity": "Kelowna",
-      "price": 115,
-      "departDate": "2026-12-05",
-      "returnDate": "2026-12-05",
-      "url": "https://www.aviasales.com/search/YVR0512YLW05121?marker=744905&currency=cad",
+      "origin": "YYC",
+      "destination": "YVR",
+      "originCity": "Calgary",
+      "destinationCity": "Vancouver",
+      "price": 164,
+      "departDate": "2027-02-10",
+      "returnDate": "2027-02-24",
+      "url": "https://www.aviasales.com/search/YYC1002YVR24021?marker=744905&currency=cad",
       "type": "domestic",
-      "bubble": "For 115 bucks Vancouver to Kelowna round trip, I'm basically paying less than a decent brunch to escape to wine country.",
+      "bubble": "For $164 roundtrip Calgary to Vancouver, I'm basically paying less per kilometer than a yak costs to rent in Tibet.",
       "stops": 0
     },
     {
-      "origin": "YOW",
+      "origin": "YYJ",
       "destination": "YEG",
-      "originCity": "Ottawa",
+      "originCity": "Victoria",
       "destinationCity": "Edmonton",
-      "price": 190,
-      "departDate": "2027-01-29",
-      "returnDate": "2027-01-31",
-      "url": "https://www.aviasales.com/search/YOW2901YEG31011?marker=744905&currency=cad",
-      "type": "domestic",
-      "bubble": "Flying Ottawa to Edmonton for $190 is cheaper than pretending to enjoy another Parliament Hill tour with visiting relatives.",
-      "stops": 0
-    },
-    {
-      "origin": "YQR",
-      "destination": "YYZ",
-      "originCity": "Regina",
-      "destinationCity": "Toronto",
       "price": 212,
-      "departDate": "2027-01-09",
-      "returnDate": "2027-01-15",
-      "url": "https://www.aviasales.com/search/YQR0901YYZ15011?marker=744905&currency=cad",
+      "departDate": "2027-01-15",
+      "returnDate": "2027-01-18",
+      "url": "https://www.aviasales.com/search/YYJ1501YEG18011?marker=744905&currency=cad",
       "type": "domestic",
-      "bubble": "I'm flying Regina to Toronto for $212—cheaper than a Roughriders season ticket to watch disappointment live.",
+      "bubble": "Flying Victoria to Edmonton for $212 is cheaper than replacing the stuffed moose my cat knocked over at the airport gift shop.",
       "stops": 0
     },
     {
-      "origin": "YWG",
+      "origin": "YHZ",
+      "destination": "YYZ",
+      "originCity": "Halifax",
+      "destinationCity": "Toronto",
+      "price": 221,
+      "departDate": "2027-04-23",
+      "returnDate": "2027-04-26",
+      "url": "https://www.aviasales.com/search/YHZ2304YYZ26041?marker=744905&currency=cad",
+      "type": "domestic",
+      "bubble": "Halifax to Toronto for $221? That's less than what a confused seagull spends on sunscreen for a Maritimes summer.",
+      "stops": 0
+    },
+    {
+      "origin": "YLW",
       "destination": "YYC",
-      "originCity": "Winnipeg",
+      "originCity": "Kelowna",
       "destinationCity": "Calgary",
-      "price": 249,
-      "departDate": "2027-04-16",
-      "returnDate": "2027-04-23",
-      "url": "https://www.aviasales.com/search/YWG1604YYC23041?marker=744905&currency=cad",
+      "price": 226,
+      "departDate": "2027-01-08",
+      "returnDate": "2027-01-10",
+      "url": "https://www.aviasales.com/search/YLW0801YYC10011?marker=744905&currency=cad",
       "type": "domestic",
-      "bubble": "Winnipeg to Calgary for $249 means I'm paying less than a Stampeders ticket to actually enjoy myself.",
+      "bubble": "Kelowna to Calgary for $226 means I'm paying less than the deposit on that timeshare a stranger cornered me about at the food court.",
       "stops": 0
     },
     {
-      "origin": "YXE",
-      "destination": "YOW",
-      "originCity": "Saskatoon",
-      "destinationCity": "Ottawa",
-      "price": 257,
-      "departDate": "2027-01-31",
-      "returnDate": "2027-03-03",
-      "url": "https://www.aviasales.com/search/YXE3101YOW03031?marker=744905&currency=cad",
+      "origin": "YVR",
+      "destination": "YUL",
+      "originCity": "Vancouver",
+      "destinationCity": "Montreal",
+      "price": 297,
+      "departDate": "2027-01-15",
+      "returnDate": "2027-01-28",
+      "url": "https://www.aviasales.com/search/YVR1501YUL28011?marker=744905&currency=cad",
       "type": "domestic",
-      "bubble": "Saskatoon to Ottawa for $257 means I'm escaping the prairies cheaper than a Roughriders jersey costs to regret wearing.",
+      "bubble": "Vancouver to Montreal for $297 is basically paying less per hour than it costs to apologize sincerely for being late to dinner.",
       "stops": 0
     },
     {
-      "origin": "YUL",
-      "destination": "YWG",
-      "originCity": "Montreal",
-      "destinationCity": "Winnipeg",
-      "price": 346,
-      "departDate": "2026-12-28",
-      "returnDate": "2026-12-30",
-      "url": "https://www.aviasales.com/search/YUL2812YWG30121?marker=744905&currency=cad",
+      "origin": "YYZ",
+      "destination": "YYT",
+      "originCity": "Toronto",
+      "destinationCity": "St. John's",
+      "price": 307,
+      "departDate": "2027-01-10",
+      "returnDate": "2027-01-12",
+      "url": "https://www.aviasales.com/search/YYZ1001YYT12011?marker=744905&currency=cad",
       "type": "domestic",
-      "bubble": "Montreal to Winnipeg for $346 is basically paying less than a Habs jersey to freeze somewhere even colder than my ex's heart.",
+      "bubble": "Flying Toronto to St. John's for $307 costs less than replacing the screech-in certificate I'll inevitably lose at a downtown bar.",
       "stops": 0
     }
   ],
   "international": [
     {
       "origin": "YEG",
-      "destination": "PVR",
+      "destination": "PHX",
       "originCity": "Edmonton",
-      "destinationCity": "Puerto Vallarta",
-      "price": 397,
-      "departDate": "2026-12-12",
-      "returnDate": "2026-12-19",
-      "url": "https://www.aviasales.com/search/YEG1212PVR19121?marker=744905&currency=cad",
+      "destinationCity": "Phoenix",
+      "price": 218,
+      "departDate": "2027-01-17",
+      "returnDate": "2027-01-21",
+      "url": "https://www.aviasales.com/search/YEG1701PHX21011?marker=744905&currency=cad",
       "type": "international",
-      "bubble": "Puerto Vallarta's Old Town sits on steep cliffs where buildings literally cascade downward, creating vertical streets only locals navigate confidently daily."
-    },
-    {
-      "origin": "YEG",
-      "destination": "SJD",
-      "originCity": "Edmonton",
-      "destinationCity": "Los Cabos",
-      "price": 463,
-      "departDate": "2027-01-26",
-      "returnDate": "2027-02-05",
-      "url": "https://www.aviasales.com/search/YEG2601SJD05021?marker=744905&currency=cad",
-      "type": "international",
-      "bubble": "Los Cabos sits where Pacific and Atlantic currents collide, creating world-class sport fishing that rivals anywhere on Earth for under five hundred dollars roundtrip."
-    },
-    {
-      "origin": "YEG",
-      "destination": "LAX",
-      "originCity": "Edmonton",
-      "destinationCity": "Los Angeles",
-      "price": 386,
-      "departDate": "2027-05-04",
-      "returnDate": "2027-05-14",
-      "url": "https://www.aviasales.com/search/YEG0405LAX14051?marker=744905&currency=cad",
-      "type": "international",
-      "bubble": "Los Angeles has more museums than any North American city—over 840—meaning you could visit a different one daily for over two years."
+      "bubble": "Phoenix gets 300 days of sunshine yearly, making it drier than the Atacama Desert—your skin will forget what humidity even means, honestly."
     },
     {
       "origin": "YYC",
-      "destination": "DUB",
+      "destination": "CDG",
       "originCity": "Calgary",
-      "destinationCity": "Dublin",
-      "price": 834,
-      "departDate": "2027-05-04",
-      "returnDate": "2027-05-14",
-      "url": "https://www.aviasales.com/search/YYC0405DUB14051?marker=744905&currency=cad",
+      "destinationCity": "Paris",
+      "price": 582,
+      "departDate": "2027-01-13",
+      "returnDate": "2027-01-17",
+      "url": "https://www.aviasales.com/search/YYC1301CDG17011?marker=744905&currency=cad",
       "type": "international",
-      "bubble": "Dublin's literary pub crawl tradition means you're drinking in the actual bars where Joyce, Beckett, and Wilde once wrote masterpieces between pints daily."
+      "bubble": "Paris has more public art installations per square kilometer than any European capital, with over twelve thousand murals hidden in plain sight across neighborhoods."
     },
     {
       "origin": "YEG",
-      "destination": "SFO",
+      "destination": "LAS",
       "originCity": "Edmonton",
-      "destinationCity": "San Francisco",
-      "price": 395,
-      "departDate": "2027-01-26",
-      "returnDate": "2027-02-05",
-      "url": "https://www.aviasales.com/search/YEG2601SFO05021?marker=744905&currency=cad",
+      "destinationCity": "Las Vegas",
+      "price": 327,
+      "departDate": "2027-02-02",
+      "returnDate": "2027-02-12",
+      "url": "https://www.aviasales.com/search/YEG0202LAS12021?marker=744905&currency=cad",
       "type": "international",
-      "bubble": "San Francisco's Chinatown predates the Gold Rush with its own currency, postal system, and courts, functioning as a completely independent city-state within America."
+      "bubble": "Las Vegas's Luxor hotel contains a working Egyptian tomb replica with actual mummified remains, drawing archaeology enthusiasts and curious Canadians simultaneously."
     },
     {
       "origin": "YYC",
-      "destination": "FRA",
+      "destination": "LHR",
       "originCity": "Calgary",
-      "destinationCity": "Frankfurt",
-      "price": 1160,
-      "departDate": "2027-04-12",
-      "returnDate": "2027-05-05",
-      "url": "https://www.aviasales.com/search/YYC1204FRA05051?marker=744905&currency=cad",
+      "destinationCity": "London",
+      "price": 776,
+      "departDate": "2027-01-21",
+      "returnDate": "2027-02-09",
+      "url": "https://www.aviasales.com/search/YYC2101LHR09021?marker=744905&currency=cad",
       "type": "international",
-      "bubble": "Frankfurt's Main River waterfront has more museums per square kilometer than anywhere globally, turning one afternoon into an entire art history degree."
+      "bubble": "London's underground tunnels contain secret wartime bunkers where Churchill strategized, now accessible through hidden passages beneath ordinary streets."
+    },
+    {
+      "origin": "YEG",
+      "destination": "IAH",
+      "originCity": "Edmonton",
+      "destinationCity": "Houston",
+      "price": 596,
+      "departDate": "2027-02-02",
+      "returnDate": "2027-02-12",
+      "url": "https://www.aviasales.com/search/YEG0202IAH12021?marker=744905&currency=cad",
+      "type": "international",
+      "bubble": "Houston's Museum of Fine Arts holds more Rembrandt paintings than most European museums, rivaling Amsterdam's collections completely."
+    },
+    {
+      "origin": "YYC",
+      "destination": "AMS",
+      "originCity": "Calgary",
+      "destinationCity": "Amsterdam",
+      "price": 1292,
+      "departDate": "2027-01-11",
+      "returnDate": "2027-01-17",
+      "url": "https://www.aviasales.com/search/YYC1101AMS17011?marker=744905&currency=cad",
+      "type": "international",
+      "bubble": "Amsterdam's Anne Frank House receives three thousand daily visitors in a space smaller than most Canadian basements, creating profoundly moving encounters."
     }
   ],
   "business": [
@@ -163,7 +163,7 @@
       "label": "Direct — KLM year-round",
       "url": "https://www.aviasales.com/search/YEGAMS1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Edmonton's brutal winters make Amsterdam's canal-side cycling through tulip season feel like escaping to an entirely different planet temporarily."
+      "bubble": "Direct business class Edmonton to Amsterdam beats paying for that overpriced airport neck pillow you'll lose anyway."
     },
     {
       "origin": "YEG",
@@ -173,7 +173,7 @@
       "label": "Direct — United year-round",
       "url": "https://www.aviasales.com/search/YEGIAH1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Flying Edmonton to Houston direct business means escaping prairie winters for NASA moon rocks and actual sunshine simultaneously."
+      "bubble": "Business class Edmonton to Houston means arriving fresher than the oil executives deplaning behind me at their conference."
     },
     {
       "origin": "YEG",
@@ -183,7 +183,7 @@
       "label": "Direct — United year-round",
       "url": "https://www.aviasales.com/search/YEGDEN1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Edmonton to Denver business class beats paying Colorado resort prices just to breathe thinner air pretentiously."
+      "bubble": "Business class Edmonton to Denver: arriving so oxygenated, the Mile High City's thin air feels like sea level comfort."
     },
     {
       "origin": "YEG",
@@ -193,7 +193,7 @@
       "label": "Direct — WestJet year-round",
       "url": "https://www.aviasales.com/search/YEGLAX1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Edmonton to Los Angeles business class beats paying resort prices just to pretend sunshine improves your personality genuinely."
+      "bubble": "Business class Edmonton to Los Angeles means arriving before my luggage's tan fades from the flight."
     },
     {
       "origin": "YEG",
@@ -203,7 +203,7 @@
       "label": "Direct — WestJet seasonal",
       "url": "https://www.aviasales.com/search/YEGKEF1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Edmonton to Reykjavik business class beats paying resort prices to bathe in geothermal pools while ignoring actual responsibilities entirely."
+      "bubble": "Direct business class Edmonton to Reykjavik means arriving before the midnight sun even considers setting down for a nap."
     },
     {
       "origin": "YEG",
@@ -213,7 +213,7 @@
       "label": "Direct — Alaska Airlines year-round",
       "url": "https://www.aviasales.com/search/YEGSEA1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Flying Edmonton to Seattle business class beats paying resort prices just to watch rain fall horizontally with better legroom."
+      "bubble": "Business class Edmonton to Seattle beats paying Seattle coffee prices for mediocre bean water during layovers."
     },
     {
       "origin": "YEG",
@@ -223,7 +223,7 @@
       "label": "Direct — WestJet year-round",
       "url": "https://www.aviasales.com/search/YEGLAS1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Flying Edmonton to Las Vegas business class beats paying resort prices to lose money in air conditioning while pretending it's relaxation."
+      "bubble": "Direct business class Edmonton to Vegas means arriving too refreshed to lose my money responsibly."
     },
     {
       "origin": "YEG",
@@ -233,7 +233,7 @@
       "label": "Direct — WestJet year-round",
       "url": "https://www.aviasales.com/search/YEGPHX1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Edmonton to Phoenix direct business class beats paying desert resort prices just to sweat expensively in someone else's air conditioning."
+      "bubble": "Business class Edmonton to Phoenix: arriving so well-rested, the desert heat feels like gentle encouragement to actually leave my hotel room."
     },
     {
       "origin": "YEG",
@@ -243,7 +243,7 @@
       "label": "Direct — WestJet year-round",
       "url": "https://www.aviasales.com/search/YEGMSP1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Edmonton to Minneapolis business class beats paying Mall of America prices just to shop indoors while pretending it's travel."
+      "bubble": "Direct business class Edmonton to Minneapolis means arriving too awake to get lost in that underground mall maze."
     },
     {
       "origin": "YEG",
@@ -253,7 +253,7 @@
       "label": "Direct — Air Canada seasonal",
       "url": "https://www.aviasales.com/search/YEGSFO1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Edmonton to San Francisco business class beats paying Silicon Valley hotel prices just to pretend overpriced avocado toast equals actual innovation."
+      "bubble": "Direct business class Edmonton to San Francisco means arriving so well-rested, I'll actually navigate the hills without complaining once."
     },
     {
       "origin": "YYC",
@@ -263,7 +263,7 @@
       "label": "Direct — Air Canada + WestJet year-round",
       "url": "https://www.aviasales.com/search/YYCLHR1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Flying Calgary to London direct business class means escaping prairie winters for Big Ben views and actual sophistication simultaneously."
+      "bubble": "Direct business class Calgary to London means arriving so refreshed, I'll actually enjoy British small talk without faking jet lag excuses."
     },
     {
       "origin": "YYC",
@@ -273,7 +273,7 @@
       "label": "Direct — WestJet year-round",
       "url": "https://www.aviasales.com/search/YYCCDG1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Calgary to Paris business class means trading chinook winds for Seine views and actual croissants that justify the splurge completely."
+      "bubble": "Direct business class Calgary to Paris means arriving so impeccably groomed, the locals assume I'm visiting family instead of touring museums."
     },
     {
       "origin": "YYC",
@@ -283,7 +283,7 @@
       "label": "Direct — KLM year-round",
       "url": "https://www.aviasales.com/search/YYCAMS1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Calgary to Amsterdam business class beats paying resort prices to cycle through tulip fields while pretending prairie dust never existed."
+      "bubble": "Business class Calgary to Amsterdam means arriving so well-rested, I'll actually appreciate the canal architecture without napping in a brown café."
     },
     {
       "origin": "YYC",
@@ -293,7 +293,7 @@
       "label": "Direct — Discover Airlines year-round",
       "url": "https://www.aviasales.com/search/YYCFRA1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Direct Calgary to Frankfurt business class means trading prairie dust for Goethe's birthplace and world-class museums without economy seat regrets."
+      "bubble": "Direct business class Calgary to Frankfurt beats paying Frankfurt hotel prices for a mediocre nap pretending to be productive."
     },
     {
       "origin": "YYC",
@@ -303,7 +303,7 @@
       "label": "Direct — Etihad year-round",
       "url": "https://www.aviasales.com/search/YYCAUH1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Calgary to Abu Dhabi direct business class means trading minus thirty for desert luxury without touching ground once."
+      "bubble": "Business class Calgary to Abu Dhabi beats paying desert resort prices for mediocre air conditioning pretending to be luxury."
     },
     {
       "origin": "YYC",
@@ -313,7 +313,7 @@
       "label": "Direct — WestJet seasonal",
       "url": "https://www.aviasales.com/search/YYCFCO1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Flying Calgary to Rome direct business class means trading prairie dust for Renaissance art without a single layover's regret."
+      "bubble": "Direct business class Calgary to Rome means arriving so refreshed, I'll actually navigate the Colosseum without accidentally joining a tour group."
     },
     {
       "origin": "YYC",
@@ -323,7 +323,7 @@
       "label": "Direct — WestJet seasonal",
       "url": "https://www.aviasales.com/search/YYCBCN1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Calgary to Barcelona direct business means trading prairie dust for Gaudí's fever dreams with actual legroom."
+      "bubble": "Direct business class Calgary to Barcelona means arriving so well-rested, I'll actually appreciate Gaudí's chaos without mistaking it for jet lag hallucinations."
     },
     {
       "origin": "YYC",
@@ -333,19 +333,19 @@
       "label": "Direct — WestJet seasonal",
       "url": "https://www.aviasales.com/search/YYCDUB1?marker=744905&currency=cad&trip_class=1",
       "type": "business",
-      "bubble": "Flying Calgary to Dublin direct business means trading prairie winters for Irish whiskey and actual charm without economy seat regrets."
+      "bubble": "Flying Calgary to Dublin direct business class means arriving so refreshed, I'll actually enjoy Irish coffee without blaming jet lag for the questionable decisions."
     }
   ],
   "edmonton": {
     "domestic": [
       {
         "origin": "YEG",
-        "destination": "YLW",
+        "destination": "YVR",
         "originCity": "Edmonton",
-        "destinationCity": "Kelowna",
-        "price": 256,
-        "departDate": "2026-12-05",
-        "url": "https://www.aviasales.com/search/YEG0512YLW07121?marker=744905&currency=cad",
+        "destinationCity": "Vancouver",
+        "price": 145,
+        "departDate": "2027-01-06",
+        "url": "https://www.aviasales.com/search/YEG0601YVR09011?marker=744905&currency=cad",
         "type": "domestic",
         "stops": 0
       },
@@ -354,9 +354,20 @@
         "destination": "YYZ",
         "originCity": "Edmonton",
         "destinationCity": "Toronto",
-        "price": 277,
-        "departDate": "2027-01-30",
-        "url": "https://www.aviasales.com/search/YEG3001YYZ04021?marker=744905&currency=cad",
+        "price": 298,
+        "departDate": "2027-01-20",
+        "url": "https://www.aviasales.com/search/YEG2001YYZ20011?marker=744905&currency=cad",
+        "type": "domestic",
+        "stops": 0
+      },
+      {
+        "origin": "YEG",
+        "destination": "YUL",
+        "originCity": "Edmonton",
+        "destinationCity": "Montreal",
+        "price": 340,
+        "departDate": "2027-05-31",
+        "url": "https://www.aviasales.com/search/YEG3105YUL20061?marker=744905&currency=cad",
         "type": "domestic",
         "stops": 0
       }
@@ -367,9 +378,9 @@
         "destination": "AMS",
         "originCity": "Edmonton",
         "destinationCity": "Amsterdam",
-        "price": 1081,
-        "departDate": "2027-02-06",
-        "url": "https://www.aviasales.com/search/YEG0602AMS13021?marker=744905&currency=cad",
+        "price": null,
+        "departDate": "2027-02-02",
+        "url": "https://www.aviasales.com/search/YEG0202AMS12021?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -377,9 +388,9 @@
         "destination": "IAH",
         "originCity": "Edmonton",
         "destinationCity": "Houston",
-        "price": 583,
-        "departDate": "2027-05-04",
-        "url": "https://www.aviasales.com/search/YEG0405IAH14051?marker=744905&currency=cad",
+        "price": 596,
+        "departDate": "2027-02-02",
+        "url": "https://www.aviasales.com/search/YEG0202IAH12021?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -387,9 +398,9 @@
         "destination": "DEN",
         "originCity": "Edmonton",
         "destinationCity": "Denver",
-        "price": 631,
-        "departDate": "2027-01-26",
-        "url": "https://www.aviasales.com/search/YEG2601DEN05021?marker=744905&currency=cad",
+        "price": 730,
+        "departDate": "2027-04-01",
+        "url": "https://www.aviasales.com/search/YEG0104DEN05041?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -397,9 +408,9 @@
         "destination": "LAX",
         "originCity": "Edmonton",
         "destinationCity": "Los Angeles",
-        "price": 386,
-        "departDate": "2027-05-04",
-        "url": "https://www.aviasales.com/search/YEG0405LAX14051?marker=744905&currency=cad",
+        "price": 714,
+        "departDate": "2027-06-04",
+        "url": "https://www.aviasales.com/search/YEG0406LAX06061?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -408,8 +419,8 @@
         "originCity": "Edmonton",
         "destinationCity": "Reykjavik",
         "price": null,
-        "departDate": "2027-03-16",
-        "url": "https://www.aviasales.com/search/YEG1603KEF26031?marker=744905&currency=cad",
+        "departDate": "2027-03-23",
+        "url": "https://www.aviasales.com/search/YEG2303KEF02041?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -417,9 +428,9 @@
         "destination": "SEA",
         "originCity": "Edmonton",
         "destinationCity": "Seattle",
-        "price": 721,
-        "departDate": "2026-12-25",
-        "url": "https://www.aviasales.com/search/YEG2512SEA27121?marker=744905&currency=cad",
+        "price": 629,
+        "departDate": "2027-08-02",
+        "url": "https://www.aviasales.com/search/YEG0208SEA06091?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -427,9 +438,9 @@
         "destination": "LAS",
         "originCity": "Edmonton",
         "destinationCity": "Las Vegas",
-        "price": 309,
-        "departDate": "2027-01-26",
-        "url": "https://www.aviasales.com/search/YEG2601LAS05021?marker=744905&currency=cad",
+        "price": 327,
+        "departDate": "2027-02-02",
+        "url": "https://www.aviasales.com/search/YEG0202LAS12021?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -437,9 +448,9 @@
         "destination": "PHX",
         "originCity": "Edmonton",
         "destinationCity": "Phoenix",
-        "price": 238,
-        "departDate": "2027-01-26",
-        "url": "https://www.aviasales.com/search/YEG2601PHX05021?marker=744905&currency=cad",
+        "price": 218,
+        "departDate": "2027-01-17",
+        "url": "https://www.aviasales.com/search/YEG1701PHX21011?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -447,9 +458,9 @@
         "destination": "MSP",
         "originCity": "Edmonton",
         "destinationCity": "Minneapolis",
-        "price": 333,
-        "departDate": "2027-01-26",
-        "url": "https://www.aviasales.com/search/YEG2601MSP05021?marker=744905&currency=cad",
+        "price": 354,
+        "departDate": "2027-02-02",
+        "url": "https://www.aviasales.com/search/YEG0202MSP12021?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -457,9 +468,9 @@
         "destination": "SFO",
         "originCity": "Edmonton",
         "destinationCity": "San Francisco",
-        "price": 395,
-        "departDate": "2027-01-26",
-        "url": "https://www.aviasales.com/search/YEG2601SFO05021?marker=744905&currency=cad",
+        "price": 443,
+        "departDate": "2027-05-11",
+        "url": "https://www.aviasales.com/search/YEG1105SFO21051?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -467,9 +478,9 @@
         "destination": "PVR",
         "originCity": "Edmonton",
         "destinationCity": "Puerto Vallarta",
-        "price": 397,
-        "departDate": "2026-12-12",
-        "url": "https://www.aviasales.com/search/YEG1212PVR19121?marker=744905&currency=cad",
+        "price": 624,
+        "departDate": "2026-12-20",
+        "url": "https://www.aviasales.com/search/YEG2012PVR25121?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -477,9 +488,9 @@
         "destination": "SJD",
         "originCity": "Edmonton",
         "destinationCity": "Los Cabos",
-        "price": 463,
-        "departDate": "2027-01-26",
-        "url": "https://www.aviasales.com/search/YEG2601SJD05021?marker=744905&currency=cad",
+        "price": 512,
+        "departDate": "2027-03-23",
+        "url": "https://www.aviasales.com/search/YEG2303SJD02041?marker=744905&currency=cad",
         "type": "international"
       }
     ],
@@ -492,7 +503,7 @@
         "label": "Direct — KLM year-round",
         "url": "https://www.aviasales.com/search/YEGAMS1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Edmonton's brutal winters make Amsterdam's canal-side cycling through tulip season feel like escaping to an entirely different planet temporarily."
+        "bubble": "Direct business class Edmonton to Amsterdam beats paying for that overpriced airport neck pillow you'll lose anyway."
       },
       {
         "origin": "YEG",
@@ -502,7 +513,7 @@
         "label": "Direct — United year-round",
         "url": "https://www.aviasales.com/search/YEGIAH1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Flying Edmonton to Houston direct business means escaping prairie winters for NASA moon rocks and actual sunshine simultaneously."
+        "bubble": "Business class Edmonton to Houston means arriving fresher than the oil executives deplaning behind me at their conference."
       },
       {
         "origin": "YEG",
@@ -512,7 +523,7 @@
         "label": "Direct — United year-round",
         "url": "https://www.aviasales.com/search/YEGDEN1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Edmonton to Denver business class beats paying Colorado resort prices just to breathe thinner air pretentiously."
+        "bubble": "Business class Edmonton to Denver: arriving so oxygenated, the Mile High City's thin air feels like sea level comfort."
       },
       {
         "origin": "YEG",
@@ -522,7 +533,7 @@
         "label": "Direct — WestJet year-round",
         "url": "https://www.aviasales.com/search/YEGLAX1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Edmonton to Los Angeles business class beats paying resort prices just to pretend sunshine improves your personality genuinely."
+        "bubble": "Business class Edmonton to Los Angeles means arriving before my luggage's tan fades from the flight."
       },
       {
         "origin": "YEG",
@@ -532,7 +543,7 @@
         "label": "Direct — WestJet seasonal",
         "url": "https://www.aviasales.com/search/YEGKEF1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Edmonton to Reykjavik business class beats paying resort prices to bathe in geothermal pools while ignoring actual responsibilities entirely."
+        "bubble": "Direct business class Edmonton to Reykjavik means arriving before the midnight sun even considers setting down for a nap."
       },
       {
         "origin": "YEG",
@@ -542,7 +553,7 @@
         "label": "Direct — Alaska Airlines year-round",
         "url": "https://www.aviasales.com/search/YEGSEA1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Flying Edmonton to Seattle business class beats paying resort prices just to watch rain fall horizontally with better legroom."
+        "bubble": "Business class Edmonton to Seattle beats paying Seattle coffee prices for mediocre bean water during layovers."
       },
       {
         "origin": "YEG",
@@ -552,7 +563,7 @@
         "label": "Direct — WestJet year-round",
         "url": "https://www.aviasales.com/search/YEGLAS1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Flying Edmonton to Las Vegas business class beats paying resort prices to lose money in air conditioning while pretending it's relaxation."
+        "bubble": "Direct business class Edmonton to Vegas means arriving too refreshed to lose my money responsibly."
       },
       {
         "origin": "YEG",
@@ -562,7 +573,7 @@
         "label": "Direct — WestJet year-round",
         "url": "https://www.aviasales.com/search/YEGPHX1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Edmonton to Phoenix direct business class beats paying desert resort prices just to sweat expensively in someone else's air conditioning."
+        "bubble": "Business class Edmonton to Phoenix: arriving so well-rested, the desert heat feels like gentle encouragement to actually leave my hotel room."
       },
       {
         "origin": "YEG",
@@ -572,7 +583,7 @@
         "label": "Direct — WestJet year-round",
         "url": "https://www.aviasales.com/search/YEGMSP1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Edmonton to Minneapolis business class beats paying Mall of America prices just to shop indoors while pretending it's travel."
+        "bubble": "Direct business class Edmonton to Minneapolis means arriving too awake to get lost in that underground mall maze."
       },
       {
         "origin": "YEG",
@@ -582,7 +593,7 @@
         "label": "Direct — Air Canada seasonal",
         "url": "https://www.aviasales.com/search/YEGSFO1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Edmonton to San Francisco business class beats paying Silicon Valley hotel prices just to pretend overpriced avocado toast equals actual innovation."
+        "bubble": "Direct business class Edmonton to San Francisco means arriving so well-rested, I'll actually navigate the hills without complaining once."
       }
     ]
   },
@@ -590,12 +601,34 @@
     "domestic": [
       {
         "origin": "YYC",
+        "destination": "YVR",
+        "originCity": "Calgary",
+        "destinationCity": "Vancouver",
+        "price": 164,
+        "departDate": "2027-02-10",
+        "url": "https://www.aviasales.com/search/YYC1002YVR24021?marker=744905&currency=cad",
+        "type": "domestic",
+        "stops": 0
+      },
+      {
+        "origin": "YYC",
+        "destination": "YYJ",
+        "originCity": "Calgary",
+        "destinationCity": "Victoria",
+        "price": 251,
+        "departDate": "2027-01-15",
+        "url": "https://www.aviasales.com/search/YYC1501YYJ22011?marker=744905&currency=cad",
+        "type": "domestic",
+        "stops": 0
+      },
+      {
+        "origin": "YYC",
         "destination": "YEG",
         "originCity": "Calgary",
         "destinationCity": "Edmonton",
-        "price": 207,
-        "departDate": "2027-02-06",
-        "url": "https://www.aviasales.com/search/YYC0602YEG07021?marker=744905&currency=cad",
+        "price": 262,
+        "departDate": "2027-02-15",
+        "url": "https://www.aviasales.com/search/YYC1502YEG23021?marker=744905&currency=cad",
         "type": "domestic",
         "stops": 0
       }
@@ -606,7 +639,7 @@
         "destination": "LHR",
         "originCity": "Calgary",
         "destinationCity": "London",
-        "price": 699,
+        "price": 776,
         "departDate": "2027-01-21",
         "url": "https://www.aviasales.com/search/YYC2101LHR09021?marker=744905&currency=cad",
         "type": "international"
@@ -616,9 +649,9 @@
         "destination": "CDG",
         "originCity": "Calgary",
         "destinationCity": "Paris",
-        "price": 587,
-        "departDate": "2027-01-24",
-        "url": "https://www.aviasales.com/search/YYC2401CDG31011?marker=744905&currency=cad",
+        "price": 582,
+        "departDate": "2027-01-13",
+        "url": "https://www.aviasales.com/search/YYC1301CDG17011?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -626,9 +659,9 @@
         "destination": "AMS",
         "originCity": "Calgary",
         "destinationCity": "Amsterdam",
-        "price": 1581,
-        "departDate": "2026-12-03",
-        "url": "https://www.aviasales.com/search/YYC0312AMS09121?marker=744905&currency=cad",
+        "price": 1292,
+        "departDate": "2027-01-11",
+        "url": "https://www.aviasales.com/search/YYC1101AMS17011?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -636,9 +669,9 @@
         "destination": "FRA",
         "originCity": "Calgary",
         "destinationCity": "Frankfurt",
-        "price": 1160,
-        "departDate": "2027-04-12",
-        "url": "https://www.aviasales.com/search/YYC1204FRA05051?marker=744905&currency=cad",
+        "price": 1224,
+        "departDate": "2027-04-18",
+        "url": "https://www.aviasales.com/search/YYC1804FRA02051?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -646,9 +679,9 @@
         "destination": "AUH",
         "originCity": "Calgary",
         "destinationCity": "Abu Dhabi",
-        "price": 1926,
-        "departDate": "2027-01-24",
-        "url": "https://www.aviasales.com/search/YYC2401AUH04021?marker=744905&currency=cad",
+        "price": 2064,
+        "departDate": "2027-03-09",
+        "url": "https://www.aviasales.com/search/YYC0903AUH18031?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -656,7 +689,7 @@
         "destination": "FCO",
         "originCity": "Calgary",
         "destinationCity": "Rome",
-        "price": 1588,
+        "price": 1568,
         "departDate": "2027-05-05",
         "url": "https://www.aviasales.com/search/YYC0505FCO10051?marker=744905&currency=cad",
         "type": "international"
@@ -666,9 +699,9 @@
         "destination": "BCN",
         "originCity": "Calgary",
         "destinationCity": "Barcelona",
-        "price": null,
-        "departDate": "2027-03-16",
-        "url": "https://www.aviasales.com/search/YYC1603BCN26031?marker=744905&currency=cad",
+        "price": 1303,
+        "departDate": "2027-05-28",
+        "url": "https://www.aviasales.com/search/YYC2805BCN05061?marker=744905&currency=cad",
         "type": "international"
       },
       {
@@ -676,9 +709,9 @@
         "destination": "DUB",
         "originCity": "Calgary",
         "destinationCity": "Dublin",
-        "price": 834,
-        "departDate": "2027-05-04",
-        "url": "https://www.aviasales.com/search/YYC0405DUB14051?marker=744905&currency=cad",
+        "price": 814,
+        "departDate": "2027-05-01",
+        "url": "https://www.aviasales.com/search/YYC0105DUB04051?marker=744905&currency=cad",
         "type": "international"
       }
     ],
@@ -691,7 +724,7 @@
         "label": "Direct — Air Canada + WestJet year-round",
         "url": "https://www.aviasales.com/search/YYCLHR1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Flying Calgary to London direct business class means escaping prairie winters for Big Ben views and actual sophistication simultaneously."
+        "bubble": "Direct business class Calgary to London means arriving so refreshed, I'll actually enjoy British small talk without faking jet lag excuses."
       },
       {
         "origin": "YYC",
@@ -701,7 +734,7 @@
         "label": "Direct — WestJet year-round",
         "url": "https://www.aviasales.com/search/YYCCDG1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Calgary to Paris business class means trading chinook winds for Seine views and actual croissants that justify the splurge completely."
+        "bubble": "Direct business class Calgary to Paris means arriving so impeccably groomed, the locals assume I'm visiting family instead of touring museums."
       },
       {
         "origin": "YYC",
@@ -711,7 +744,7 @@
         "label": "Direct — KLM year-round",
         "url": "https://www.aviasales.com/search/YYCAMS1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Calgary to Amsterdam business class beats paying resort prices to cycle through tulip fields while pretending prairie dust never existed."
+        "bubble": "Business class Calgary to Amsterdam means arriving so well-rested, I'll actually appreciate the canal architecture without napping in a brown café."
       },
       {
         "origin": "YYC",
@@ -721,7 +754,7 @@
         "label": "Direct — Discover Airlines year-round",
         "url": "https://www.aviasales.com/search/YYCFRA1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Direct Calgary to Frankfurt business class means trading prairie dust for Goethe's birthplace and world-class museums without economy seat regrets."
+        "bubble": "Direct business class Calgary to Frankfurt beats paying Frankfurt hotel prices for a mediocre nap pretending to be productive."
       },
       {
         "origin": "YYC",
@@ -731,7 +764,7 @@
         "label": "Direct — Etihad year-round",
         "url": "https://www.aviasales.com/search/YYCAUH1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Calgary to Abu Dhabi direct business class means trading minus thirty for desert luxury without touching ground once."
+        "bubble": "Business class Calgary to Abu Dhabi beats paying desert resort prices for mediocre air conditioning pretending to be luxury."
       },
       {
         "origin": "YYC",
@@ -741,7 +774,7 @@
         "label": "Direct — WestJet seasonal",
         "url": "https://www.aviasales.com/search/YYCFCO1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Flying Calgary to Rome direct business class means trading prairie dust for Renaissance art without a single layover's regret."
+        "bubble": "Direct business class Calgary to Rome means arriving so refreshed, I'll actually navigate the Colosseum without accidentally joining a tour group."
       },
       {
         "origin": "YYC",
@@ -751,7 +784,7 @@
         "label": "Direct — WestJet seasonal",
         "url": "https://www.aviasales.com/search/YYCBCN1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Calgary to Barcelona direct business means trading prairie dust for Gaudí's fever dreams with actual legroom."
+        "bubble": "Direct business class Calgary to Barcelona means arriving so well-rested, I'll actually appreciate Gaudí's chaos without mistaking it for jet lag hallucinations."
       },
       {
         "origin": "YYC",
@@ -761,7 +794,7 @@
         "label": "Direct — WestJet seasonal",
         "url": "https://www.aviasales.com/search/YYCDUB1?marker=744905&currency=cad&trip_class=1",
         "type": "business",
-        "bubble": "Flying Calgary to Dublin direct business means trading prairie winters for Irish whiskey and actual charm without economy seat regrets."
+        "bubble": "Flying Calgary to Dublin direct business class means arriving so refreshed, I'll actually enjoy Irish coffee without blaming jet lag for the questionable decisions."
       }
     ]
   },
@@ -812,9 +845,9 @@
         "destination": "YVR",
         "originCity": "Prince George",
         "destinationCity": "Vancouver",
-        "price": 122,
-        "departDate": "2027-04-16",
-        "url": "https://www.aviasales.com/search/YXS1604YVR18041?marker=744905&currency=cad"
+        "price": 124,
+        "departDate": "2027-04-09",
+        "url": "https://www.aviasales.com/search/YXS0904YVR10041?marker=744905&currency=cad"
       },
       {
         "origin": "YXS",
