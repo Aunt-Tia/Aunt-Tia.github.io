@@ -159,7 +159,8 @@ function buildIntlCard(d) {
 }
 
 function buildBizCard(d) {
-  return '<div class="deal-card premium"><div class="deal-top biz"><div class="deal-route">' + d.origin + ' to ' + d.destination + '</div><div class="deal-cities">' + d.originCity + ' to ' + d.destinationCity + '</div><div style="font-size:0.8rem;color:var(--gold);margin-top:4px">' + d.label + '</div></div><div class="deal-body">' + (d.bubble ? '<div class="deal-note">' + d.bubble + '</div>' : '') + '<a href="' + d.url + '" class="deal-link" target="_blank" rel="noopener">Search Business Class</a></div></div>';
+  var priceHtml = d.price ? '<div class="deal-price" style="color:var(--gold);margin-top:6px">$' + d.price + ' CAD</div><div style="font-size:0.72rem;opacity:0.8">roundtrip, business class</div>' : '';
+  return '<div class="deal-card premium"><div class="deal-top biz"><div class="deal-route">' + d.origin + ' to ' + d.destination + '</div><div class="deal-cities">' + d.originCity + ' to ' + d.destinationCity + '</div><div style="font-size:0.8rem;color:var(--gold);margin-top:4px">' + d.label + '</div>' + priceHtml + '</div><div class="deal-body">' + (d.bubble ? '<div class="deal-note">' + d.bubble + '</div>' : '') + '<a href="' + d.url + '" class="deal-link" target="_blank" rel="noopener">Search Business Class</a></div></div>';
 }
 
 fetch(DEALS_URL).then(function(r){ return r.json(); }).then(function(data) {
