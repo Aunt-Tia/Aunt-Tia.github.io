@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "routes": [
     {
       "origin": "YYC",
@@ -9,7 +9,7 @@
       "lowestPrice": 115,
       "lowestDate": "2026-09-14",
       "avgPrice": 258,
-      "timesChecked": 7,
+      "timesChecked": 8,
       "savingsPct": 55
     },
     {
@@ -19,9 +19,9 @@
       "destinationCity": "Barcelona",
       "lowestPrice": 582,
       "lowestDate": "2026-10-12",
-      "avgPrice": 1208,
-      "timesChecked": 13,
-      "savingsPct": 52
+      "avgPrice": 1188,
+      "timesChecked": 14,
+      "savingsPct": 51
     },
     {
       "origin": "YEG",
@@ -30,9 +30,9 @@
       "destinationCity": "Seattle",
       "lowestPrice": 404,
       "lowestDate": "2026-11-24",
-      "avgPrice": 781,
-      "timesChecked": 17,
-      "savingsPct": 48
+      "avgPrice": 792,
+      "timesChecked": 18,
+      "savingsPct": 49
     },
     {
       "origin": "YEG",
@@ -41,8 +41,8 @@
       "destinationCity": "Puerto Vallarta",
       "lowestPrice": 216,
       "lowestDate": "2026-11-02",
-      "avgPrice": 407,
-      "timesChecked": 10,
+      "avgPrice": 411,
+      "timesChecked": 11,
       "savingsPct": 47
     },
     {
@@ -52,9 +52,9 @@
       "destinationCity": "Vancouver",
       "lowestPrice": 137,
       "lowestDate": "2026-09-14",
-      "avgPrice": 235,
-      "timesChecked": 8,
-      "savingsPct": 42
+      "avgPrice": 243,
+      "timesChecked": 9,
+      "savingsPct": 44
     },
     {
       "origin": "YLW",
@@ -69,25 +69,25 @@
     },
     {
       "origin": "YEG",
-      "destination": "LAS",
-      "originCity": "Edmonton",
-      "destinationCity": "Las Vegas",
-      "lowestPrice": 269,
-      "lowestDate": "2026-10-26",
-      "avgPrice": 462,
-      "timesChecked": 17,
-      "savingsPct": 42
-    },
-    {
-      "origin": "YEG",
       "destination": "LAX",
       "originCity": "Edmonton",
       "destinationCity": "Los Angeles",
       "lowestPrice": 384,
       "lowestDate": "2026-09-14",
-      "avgPrice": 636,
-      "timesChecked": 17,
-      "savingsPct": 40
+      "avgPrice": 647,
+      "timesChecked": 18,
+      "savingsPct": 41
+    },
+    {
+      "origin": "YEG",
+      "destination": "LAS",
+      "originCity": "Edmonton",
+      "destinationCity": "Las Vegas",
+      "lowestPrice": 269,
+      "lowestDate": "2026-10-26",
+      "avgPrice": 455,
+      "timesChecked": 18,
+      "savingsPct": 41
     },
     {
       "origin": "YYC",
@@ -107,31 +107,9 @@
       "destinationCity": "Victoria",
       "lowestPrice": 118,
       "lowestDate": "2026-09-14",
-      "avgPrice": 189,
-      "timesChecked": 7,
-      "savingsPct": 38
-    },
-    {
-      "origin": "YEG",
-      "destination": "PHX",
-      "originCity": "Edmonton",
-      "destinationCity": "Phoenix",
-      "lowestPrice": 218,
-      "lowestDate": "2026-12-08",
-      "avgPrice": 352,
-      "timesChecked": 17,
-      "savingsPct": 38
-    },
-    {
-      "origin": "YVR",
-      "destination": "YLW",
-      "originCity": "Vancouver",
-      "destinationCity": "Kelowna",
-      "lowestPrice": 88,
-      "lowestDate": "2026-08-31",
-      "avgPrice": 142,
-      "timesChecked": 7,
-      "savingsPct": 38
+      "avgPrice": 194,
+      "timesChecked": 8,
+      "savingsPct": 39
     },
     {
       "origin": "YEG",
@@ -140,8 +118,41 @@
       "destinationCity": "Houston",
       "lowestPrice": 487,
       "lowestDate": "2026-08-31",
-      "avgPrice": 778,
-      "timesChecked": 17,
+      "avgPrice": 775,
+      "timesChecked": 18,
+      "savingsPct": 37
+    },
+    {
+      "origin": "YEG",
+      "destination": "PHX",
+      "originCity": "Edmonton",
+      "destinationCity": "Phoenix",
+      "lowestPrice": 218,
+      "lowestDate": "2026-12-08",
+      "avgPrice": 347,
+      "timesChecked": 18,
+      "savingsPct": 37
+    },
+    {
+      "origin": "YVR",
+      "destination": "YLW",
+      "originCity": "Vancouver",
+      "destinationCity": "Kelowna",
+      "lowestPrice": 88,
+      "lowestDate": "2026-08-31",
+      "avgPrice": 139,
+      "timesChecked": 8,
+      "savingsPct": 37
+    },
+    {
+      "origin": "YYC",
+      "destination": "YLW",
+      "originCity": "Calgary",
+      "destinationCity": "Kelowna",
+      "lowestPrice": 108,
+      "lowestDate": "2026-09-14",
+      "avgPrice": 171,
+      "timesChecked": 8,
       "savingsPct": 37
     },
     {
@@ -152,18 +163,7 @@
       "lowestPrice": 395,
       "lowestDate": "2026-12-01",
       "avgPrice": 584,
-      "timesChecked": 17,
-      "savingsPct": 32
-    },
-    {
-      "origin": "YOW",
-      "destination": "YYC",
-      "originCity": "Ottawa",
-      "destinationCity": "Calgary",
-      "lowestPrice": 187,
-      "lowestDate": "2026-10-19",
-      "avgPrice": 273,
-      "timesChecked": 4,
+      "timesChecked": 18,
       "savingsPct": 32
     },
     {
@@ -179,13 +179,35 @@
     },
     {
       "origin": "YWG",
+      "destination": "YOW",
+      "originCity": "Winnipeg",
+      "destinationCity": "Ottawa",
+      "lowestPrice": 182,
+      "lowestDate": "2026-12-21",
+      "avgPrice": 262,
+      "timesChecked": 8,
+      "savingsPct": 31
+    },
+    {
+      "origin": "YYC",
+      "destination": "FCO",
+      "originCity": "Calgary",
+      "destinationCity": "Rome",
+      "lowestPrice": 750,
+      "lowestDate": "2026-12-21",
+      "avgPrice": 1091,
+      "timesChecked": 18,
+      "savingsPct": 31
+    },
+    {
+      "origin": "YWG",
       "destination": "YYC",
       "originCity": "Winnipeg",
       "destinationCity": "Calgary",
       "lowestPrice": 167,
       "lowestDate": "2026-09-14",
       "avgPrice": 237,
-      "timesChecked": 16,
+      "timesChecked": 17,
       "savingsPct": 30
     },
     {
@@ -196,7 +218,18 @@
       "lowestPrice": 114,
       "lowestDate": "2026-09-21",
       "avgPrice": 162,
-      "timesChecked": 11,
+      "timesChecked": 12,
+      "savingsPct": 30
+    },
+    {
+      "origin": "YOW",
+      "destination": "YYC",
+      "originCity": "Ottawa",
+      "destinationCity": "Calgary",
+      "lowestPrice": 187,
+      "lowestDate": "2026-10-19",
+      "avgPrice": 268,
+      "timesChecked": 5,
       "savingsPct": 30
     },
     {
@@ -211,50 +244,6 @@
       "savingsPct": 29
     },
     {
-      "origin": "YWG",
-      "destination": "YOW",
-      "originCity": "Winnipeg",
-      "destinationCity": "Ottawa",
-      "lowestPrice": 195,
-      "lowestDate": "2026-08-24",
-      "avgPrice": 273,
-      "timesChecked": 7,
-      "savingsPct": 29
-    },
-    {
-      "origin": "YYC",
-      "destination": "AMS",
-      "originCity": "Calgary",
-      "destinationCity": "Amsterdam",
-      "lowestPrice": 877,
-      "lowestDate": "2026-09-14",
-      "avgPrice": 1228,
-      "timesChecked": 16,
-      "savingsPct": 29
-    },
-    {
-      "origin": "YYC",
-      "destination": "FCO",
-      "originCity": "Calgary",
-      "destinationCity": "Rome",
-      "lowestPrice": 787,
-      "lowestDate": "2026-11-02",
-      "avgPrice": 1111,
-      "timesChecked": 17,
-      "savingsPct": 29
-    },
-    {
-      "origin": "YYC",
-      "destination": "YLW",
-      "originCity": "Calgary",
-      "destinationCity": "Kelowna",
-      "lowestPrice": 108,
-      "lowestDate": "2026-09-14",
-      "avgPrice": 153,
-      "timesChecked": 7,
-      "savingsPct": 29
-    },
-    {
       "origin": "YYZ",
       "destination": "YOW",
       "originCity": "Toronto",
@@ -263,6 +252,39 @@
       "lowestDate": "2026-09-07",
       "avgPrice": 249,
       "timesChecked": 7,
+      "savingsPct": 28
+    },
+    {
+      "origin": "YXE",
+      "destination": "YYZ",
+      "originCity": "Saskatoon",
+      "destinationCity": "Toronto",
+      "lowestPrice": 184,
+      "lowestDate": "2026-09-28",
+      "avgPrice": 256,
+      "timesChecked": 10,
+      "savingsPct": 28
+    },
+    {
+      "origin": "YYC",
+      "destination": "AMS",
+      "originCity": "Calgary",
+      "destinationCity": "Amsterdam",
+      "lowestPrice": 877,
+      "lowestDate": "2026-09-14",
+      "avgPrice": 1226,
+      "timesChecked": 17,
+      "savingsPct": 28
+    },
+    {
+      "origin": "YYZ",
+      "destination": "YUL",
+      "originCity": "Toronto",
+      "destinationCity": "Montreal",
+      "lowestPrice": 183,
+      "lowestDate": "2026-10-05",
+      "avgPrice": 253,
+      "timesChecked": 10,
       "savingsPct": 28
     },
     {
@@ -288,17 +310,6 @@
       "savingsPct": 28
     },
     {
-      "origin": "YXE",
-      "destination": "YYZ",
-      "originCity": "Saskatoon",
-      "destinationCity": "Toronto",
-      "lowestPrice": 184,
-      "lowestDate": "2026-09-28",
-      "avgPrice": 253,
-      "timesChecked": 9,
-      "savingsPct": 27
-    },
-    {
       "origin": "YYZ",
       "destination": "YYJ",
       "originCity": "Toronto",
@@ -317,18 +328,7 @@
       "lowestPrice": 95,
       "lowestDate": "2026-09-21",
       "avgPrice": 130,
-      "timesChecked": 12,
-      "savingsPct": 27
-    },
-    {
-      "origin": "YYZ",
-      "destination": "YUL",
-      "originCity": "Toronto",
-      "destinationCity": "Montreal",
-      "lowestPrice": 183,
-      "lowestDate": "2026-10-05",
-      "avgPrice": 251,
-      "timesChecked": 9,
+      "timesChecked": 13,
       "savingsPct": 27
     },
     {
@@ -338,9 +338,9 @@
       "destinationCity": "Amsterdam",
       "lowestPrice": 927,
       "lowestDate": "2026-11-09",
-      "avgPrice": 1260,
-      "timesChecked": 13,
-      "savingsPct": 26
+      "avgPrice": 1267,
+      "timesChecked": 14,
+      "savingsPct": 27
     },
     {
       "origin": "YLW",
@@ -371,8 +371,8 @@
       "destinationCity": "Toronto",
       "lowestPrice": 184,
       "lowestDate": "2026-09-14",
-      "avgPrice": 244,
-      "timesChecked": 8,
+      "avgPrice": 245,
+      "timesChecked": 9,
       "savingsPct": 25
     },
     {
@@ -415,8 +415,8 @@
       "destinationCity": "Abu Dhabi",
       "lowestPrice": 1600,
       "lowestDate": "2026-08-24",
-      "avgPrice": 2111,
-      "timesChecked": 16,
+      "avgPrice": 2112,
+      "timesChecked": 17,
       "savingsPct": 24
     },
     {
@@ -442,17 +442,6 @@
       "savingsPct": 24
     },
     {
-      "origin": "YYC",
-      "destination": "YYZ",
-      "originCity": "Calgary",
-      "destinationCity": "Toronto",
-      "lowestPrice": 193,
-      "lowestDate": "2026-09-21",
-      "avgPrice": 255,
-      "timesChecked": 5,
-      "savingsPct": 24
-    },
-    {
       "origin": "YQM",
       "destination": "YYZ",
       "originCity": "Moncton",
@@ -470,8 +459,8 @@
       "destinationCity": "Vancouver",
       "lowestPrice": 105,
       "lowestDate": "2026-08-31",
-      "avgPrice": 136,
-      "timesChecked": 11,
+      "avgPrice": 137,
+      "timesChecked": 12,
       "savingsPct": 23
     },
     {
@@ -484,6 +473,17 @@
       "avgPrice": 518,
       "timesChecked": 10,
       "savingsPct": 23
+    },
+    {
+      "origin": "YYC",
+      "destination": "YYZ",
+      "originCity": "Calgary",
+      "destinationCity": "Toronto",
+      "lowestPrice": 193,
+      "lowestDate": "2026-09-21",
+      "avgPrice": 246,
+      "timesChecked": 6,
+      "savingsPct": 22
     },
     {
       "origin": "YYJ",
@@ -514,9 +514,31 @@
       "destinationCity": "Denver",
       "lowestPrice": 530,
       "lowestDate": "2026-11-02",
-      "avgPrice": 667,
-      "timesChecked": 17,
+      "avgPrice": 673,
+      "timesChecked": 18,
       "savingsPct": 21
+    },
+    {
+      "origin": "YYC",
+      "destination": "DUB",
+      "originCity": "Calgary",
+      "destinationCity": "Dublin",
+      "lowestPrice": 743,
+      "lowestDate": "2026-11-16",
+      "avgPrice": 936,
+      "timesChecked": 14,
+      "savingsPct": 21
+    },
+    {
+      "origin": "YHZ",
+      "destination": "YYZ",
+      "originCity": "Halifax",
+      "destinationCity": "Toronto",
+      "lowestPrice": 147,
+      "lowestDate": "2026-10-12",
+      "avgPrice": 183,
+      "timesChecked": 13,
+      "savingsPct": 20
     },
     {
       "origin": "YWG",
@@ -526,17 +548,6 @@
       "lowestPrice": 174,
       "lowestDate": "2026-12-08",
       "avgPrice": 217,
-      "timesChecked": 12,
-      "savingsPct": 20
-    },
-    {
-      "origin": "YYC",
-      "destination": "DUB",
-      "originCity": "Calgary",
-      "destinationCity": "Dublin",
-      "lowestPrice": 743,
-      "lowestDate": "2026-11-16",
-      "avgPrice": 934,
       "timesChecked": 13,
       "savingsPct": 20
     },
@@ -583,17 +594,6 @@
       "avgPrice": 297,
       "timesChecked": 9,
       "savingsPct": 19
-    },
-    {
-      "origin": "YHZ",
-      "destination": "YYZ",
-      "originCity": "Halifax",
-      "destinationCity": "Toronto",
-      "lowestPrice": 147,
-      "lowestDate": "2026-10-12",
-      "avgPrice": 179,
-      "timesChecked": 12,
-      "savingsPct": 18
     },
     {
       "origin": "YWG",
@@ -651,26 +651,26 @@
       "savingsPct": 17
     },
     {
-      "origin": "YYC",
-      "destination": "FRA",
-      "originCity": "Calgary",
-      "destinationCity": "Frankfurt",
-      "lowestPrice": 1133,
-      "lowestDate": "2026-10-12",
-      "avgPrice": 1355,
-      "timesChecked": 17,
-      "savingsPct": 16
-    },
-    {
       "origin": "YYZ",
       "destination": "YEG",
       "originCity": "Toronto",
       "destinationCity": "Edmonton",
       "lowestPrice": 206,
       "lowestDate": "2026-11-16",
-      "avgPrice": 242,
-      "timesChecked": 6,
-      "savingsPct": 15
+      "avgPrice": 244,
+      "timesChecked": 7,
+      "savingsPct": 16
+    },
+    {
+      "origin": "YYC",
+      "destination": "FRA",
+      "originCity": "Calgary",
+      "destinationCity": "Frankfurt",
+      "lowestPrice": 1133,
+      "lowestDate": "2026-10-12",
+      "avgPrice": 1345,
+      "timesChecked": 18,
+      "savingsPct": 16
     },
     {
       "origin": "YVR",
@@ -717,14 +717,25 @@
       "savingsPct": 15
     },
     {
+      "origin": "YYJ",
+      "destination": "YYC",
+      "originCity": "Victoria",
+      "destinationCity": "Calgary",
+      "lowestPrice": 211,
+      "lowestDate": "2026-12-21",
+      "avgPrice": 247,
+      "timesChecked": 2,
+      "savingsPct": 15
+    },
+    {
       "origin": "YYC",
       "destination": "LHR",
       "originCity": "Calgary",
       "destinationCity": "London",
       "lowestPrice": 699,
       "lowestDate": "2026-11-02",
-      "avgPrice": 812,
-      "timesChecked": 17,
+      "avgPrice": 809,
+      "timesChecked": 18,
       "savingsPct": 14
     },
     {
@@ -778,8 +789,8 @@
       "destinationCity": "Toronto",
       "lowestPrice": 247,
       "lowestDate": "2026-12-01",
-      "avgPrice": 285,
-      "timesChecked": 9,
+      "avgPrice": 284,
+      "timesChecked": 10,
       "savingsPct": 13
     },
     {
@@ -789,9 +800,9 @@
       "destinationCity": "Vancouver",
       "lowestPrice": 260,
       "lowestDate": "2026-11-16",
-      "avgPrice": 295,
-      "timesChecked": 6,
-      "savingsPct": 12
+      "avgPrice": 298,
+      "timesChecked": 7,
+      "savingsPct": 13
     },
     {
       "origin": "YQB",
@@ -834,7 +845,7 @@
       "lowestPrice": 149,
       "lowestDate": "2026-09-07",
       "avgPrice": 167,
-      "timesChecked": 3,
+      "timesChecked": 4,
       "savingsPct": 11
     },
     {
@@ -869,6 +880,17 @@
       "avgPrice": 320,
       "timesChecked": 4,
       "savingsPct": 10
+    },
+    {
+      "origin": "YUL",
+      "destination": "YEG",
+      "originCity": "Montreal",
+      "destinationCity": "Edmonton",
+      "lowestPrice": 249,
+      "lowestDate": "2026-12-01",
+      "avgPrice": 273,
+      "timesChecked": 2,
+      "savingsPct": 9
     },
     {
       "origin": "YYC",
@@ -919,10 +941,10 @@
       "destination": "CDG",
       "originCity": "Calgary",
       "destinationCity": "Paris",
-      "lowestPrice": 570,
-      "lowestDate": "2026-09-14",
-      "avgPrice": 592,
-      "timesChecked": 17,
+      "lowestPrice": 568,
+      "lowestDate": "2026-12-21",
+      "avgPrice": 591,
+      "timesChecked": 18,
       "savingsPct": 4
     },
     {
@@ -1234,17 +1256,6 @@
       "savingsPct": 0
     },
     {
-      "origin": "YYJ",
-      "destination": "YYC",
-      "originCity": "Victoria",
-      "destinationCity": "Calgary",
-      "lowestPrice": 283,
-      "lowestDate": "2026-10-19",
-      "avgPrice": 283,
-      "timesChecked": 1,
-      "savingsPct": 0
-    },
-    {
       "origin": "YEG",
       "destination": "YHZ",
       "originCity": "Edmonton",
@@ -1274,17 +1285,6 @@
       "lowestPrice": 266,
       "lowestDate": "2026-11-16",
       "avgPrice": 266,
-      "timesChecked": 1,
-      "savingsPct": 0
-    },
-    {
-      "origin": "YUL",
-      "destination": "YEG",
-      "originCity": "Montreal",
-      "destinationCity": "Edmonton",
-      "lowestPrice": 249,
-      "lowestDate": "2026-12-01",
-      "avgPrice": 249,
       "timesChecked": 1,
       "savingsPct": 0
     }
